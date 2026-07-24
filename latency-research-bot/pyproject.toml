@@ -1,0 +1,24 @@
+[project]
+name = "latency-research-bot"
+version = "0.1.0"
+description = "Paper-trading research system for BTC latency signals on prediction markets. Never places real orders."
+requires-python = ">=3.12"
+dependencies = [
+    "websockets>=12.0",
+    "aiohttp>=3.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["latency_bot*"]
